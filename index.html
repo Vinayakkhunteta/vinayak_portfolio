@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0b0d12" />
-  <meta name="description" content="Vinayak Khunteta — Software Developer building thoughtful web experiences and AI-powered applications." />
-  <title>Vinayak Khunteta — Developer & AI Enthusiast</title>
+  <meta name="description" content="Vinayak Khunteta — Vinayak Khunteta — Software Development, Salesforce, frontend development, and data analytics." />
+  <title>Vinayak Khunteta — Software Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -110,16 +110,73 @@
     .reveal.visible{opacity:1;transform:none}
     @media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:35px}.hero-side{min-height:280px}.orbit{width:250px}.initials{width:115px;height:115px;font-size:2.5rem}.hero{min-height:auto;padding-top:145px}.skills-grid{grid-template-columns:repeat(2,1fr)}.cert-list{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.experience{grid-template-columns:1fr;gap:10px}}
     @media(max-width:640px){.wrap{width:min(100% - 32px,var(--max))}.nav{height:68px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;padding:18px 24px 24px;background:#10131a;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}.navlinks.open{display:flex}.nav-cta{display:inline-block}.hero{padding:125px 0 70px}h1{font-size:clamp(3.1rem,16vw,5rem)}.hero-copy{font-size:.96rem}.scroll-note{margin-top:42px}section{padding:76px 0}.about-main{padding:24px}.facts{gap:9px}.fact{padding:16px}.fact b{font-size:.82rem}.project-grid,.education-grid{grid-template-columns:1fr}.project{min-height:260px}.skills-grid{grid-template-columns:1fr 1fr;gap:9px}.skill-box{padding:17px;min-height:170px}.cert-list{grid-template-columns:1fr 1fr}.contact-box{padding:27px;grid-template-columns:1fr}.contact-box .btn{width:max-content}.experience{padding:24px}.section-head p{font-size:.85rem}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+    /* ---------- Animations ---------- */
+    .progress{position:fixed;top:0;left:0;height:3px;width:100%;z-index:30;background:linear-gradient(90deg,var(--accent),var(--accent2));transform-origin:0 50%;transform:scaleX(0)}
+    .cursor-glow{position:fixed;left:0;top:0;width:460px;height:460px;margin:-230px 0 0 -230px;border-radius:50%;pointer-events:none;z-index:-1;background:radial-gradient(circle,rgba(183,243,107,.13),rgba(142,226,207,.05) 40%,transparent 68%);opacity:0;transition:opacity .4s;will-change:transform}
+    .cursor-glow.on{opacity:1}
+    .brand{display:inline-block;transition:transform .35s cubic-bezier(.34,1.56,.64,1)}.brand:hover{transform:rotate(-8deg) scale(1.12)}
+    .brand span{display:inline-block;animation:blink 1.4s steps(1) infinite}
+    .dot{animation:pulse 2s ease-out infinite}
+    .typed{color:var(--accent)}.caret{display:inline-block;width:2px;height:1em;background:var(--accent);margin-left:3px;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+    h1 .word{display:inline-block;opacity:0;transform:translateY(60%) rotate(6deg);filter:blur(6px);animation:wordIn .8s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*110ms + 200ms)}
+    h1 .accent .word{background:linear-gradient(90deg,var(--accent),var(--accent2),#e6ff9e,var(--accent));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:wordIn .8s cubic-bezier(.2,.8,.2,1) forwards,shimmer 6s linear infinite;animation-delay:calc(var(--i)*110ms + 200ms),0s}
+    .hero-copy strong{background:linear-gradient(var(--accent),var(--accent)) 0 100%/0 2px no-repeat;animation:underline 1s 1.4s ease forwards;padding-bottom:2px}
+    .orbit{animation:breathe 6s ease-in-out infinite}
+    .orbit:before{border-top-color:rgba(183,243,107,.6);animation:spin 14s linear infinite}
+    .orbit:after{animation:spin 22s linear infinite reverse}
+    .orbiter{position:absolute;inset:0;animation:spin 9s linear infinite;pointer-events:none}
+    .orbiter:before{content:"";position:absolute;top:-6px;left:50%;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--accent);box-shadow:0 0 18px 4px rgba(183,243,107,.6)}
+    .orbiter.two{animation-duration:15s;animation-direction:reverse;inset:62px}.orbiter.two:before{background:var(--accent2);width:8px;height:8px;margin-left:-4px;top:-4px;box-shadow:0 0 14px 3px rgba(142,226,207,.6)}
+    .initials{animation:float 5s ease-in-out infinite;transition:box-shadow .3s;cursor:pointer;position:relative;z-index:1}
+    .initials:hover{box-shadow:0 25px 110px rgba(183,243,107,.45)}
+    .initials.has-photo{padding:5px;overflow:hidden;border-radius:50%;width:180px;height:180px}.initials.has-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 15%;border-radius:50%;display:block}
+    @media(max-width:850px){.initials.has-photo{width:140px;height:140px}}
+    .initials.boop{animation:boop .7s cubic-bezier(.34,1.56,.64,1),float 5s ease-in-out .7s infinite}
+    .orbit-label{animation:bob 4s ease-in-out infinite}.label-two{animation-delay:-1.3s}.label-three{animation-delay:-2.6s}
+    .scroll-note span{display:inline-block;animation:bounce 1.6s ease-in-out infinite}
+    .btn{position:relative;overflow:hidden;will-change:transform}
+    .btn-primary:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:sheen 3.5s ease-in-out infinite}
+    .btn span{display:inline-block;transition:transform .25s}.btn:hover span{transform:translate(3px,-3px)}
+    .tilt{transform-style:preserve-3d;position:relative;overflow:hidden}
+    .tilt:after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),rgba(183,243,107,.12),transparent 45%)}
+    .tilt:hover:after{opacity:1}
+    .skill-box{transition:transform .25s,border-color .25s}.skill-box:hover{border-color:rgba(183,243,107,.4)}
+    .skill-box .icon{display:inline-block;transition:transform .5s cubic-bezier(.34,1.56,.64,1)}.skill-box:hover .icon{transform:rotate(360deg) scale(1.35)}
+    .project-mark{transition:transform .4s cubic-bezier(.34,1.56,.64,1),background .3s}.project:hover .project-mark{transform:rotate(-10deg) scale(1.15);background:var(--accent);color:#11170b}
+    .chip{transition:transform .2s,border-color .2s,color .2s}.chip:hover{transform:translateY(-2px);border-color:var(--accent);color:var(--accent)}
+    .fact,.cert,.edu{transition:transform .25s,border-color .25s}.fact:hover,.cert:hover,.edu:hover{transform:translateY(-4px);border-color:rgba(183,243,107,.4)}
+    .filter{transition:background .2s,color .2s,border-color .2s,transform .2s}.filter:active{transform:scale(.92)}
+    .reveal.done.tilt{transition:transform .2s ease-out,border-color .25s}
+    .project.pop{animation:popIn .5s cubic-bezier(.34,1.56,.64,1) both}
+    .reveal{transform:translateY(40px) scale(.97);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+    .contact-box{background-size:200% 200%;animation:gradientMove 10s ease infinite}
+    .contact-links a{background:linear-gradient(var(--accent),var(--accent)) 0 100%/0 1px no-repeat;transition:background-size .3s,color .2s}.contact-links a:hover{background-size:100% 1px;color:var(--accent)}
+    @keyframes wordIn{to{opacity:1;transform:none;filter:none}}
+    @keyframes shimmer{to{background-position:-300% 0}}
+    @keyframes underline{to{background-size:100% 2px}}
+    @keyframes blink{50%{opacity:0}}
+    @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(183,243,107,.55)}100%{box-shadow:0 0 0 12px rgba(183,243,107,0)}}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes breathe{50%{box-shadow:0 0 70px rgba(183,243,107,.12)}}
+    @keyframes float{0%,100%{transform:rotate(-7deg) translateY(0)}50%{transform:rotate(-3deg) translateY(-14px)}}
+    @keyframes boop{0%{transform:rotate(-7deg) scale(1)}40%{transform:rotate(12deg) scale(1.18)}100%{transform:rotate(-7deg) scale(1)}}
+    @keyframes bob{50%{transform:translateY(-6px)}}
+    @keyframes bounce{50%{transform:translateY(6px)}}
+    @keyframes sheen{0%,60%{left:-60%}100%{left:130%}}
+    @keyframes popIn{from{opacity:0;transform:scale(.85) translateY(20px)}to{opacity:1;transform:none}}
+    @keyframes gradientMove{50%{background-position:100% 100%}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.reveal,h1 .word{opacity:1;transform:none;filter:none}.hero-copy strong{background-size:100% 2px}.cursor-glow,.progress{display:none}}
   </style>
 </head>
 <body>
+<div class="progress" id="progress"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
 <header class="topbar" id="topbar">
   <div class="wrap nav">
-    <a class="brand" href="#home">VK<span>.</span></a>
+    <a class="brand" href="#home"><b data-initials style="font-weight:inherit">VK</b><span>.</span></a>
     <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">Menu ☰</button>
     <nav class="navlinks" id="navlinks">
-      <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#education">Education</a><a class="nav-cta" href="#contact">Let's talk ↗</a>
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a class="nav-cta" href="#contact">Let's talk ↗</a>
     </nav>
   </div>
 </header>
@@ -129,12 +186,12 @@
     <div class="wrap hero-grid">
       <div class="reveal">
         <div class="availability"><span class="dot"></span> Open to opportunities & collaborations</div>
-        <div class="eyebrow">Software developer · AI & ML</div>
+        <div class="eyebrow"><span class="typed" id="typed">Software developer · AI & ML</span><span class="caret" aria-hidden="true"></span></div>
         <h1>Building useful<br><span class="accent">things with</span><br>technology.</h1>
-        <p class="hero-copy">Hey, I'm <strong>Vinayak Khunteta</strong> — an MCA graduate in AI & ML who enjoys turning ideas into clean digital experiences, practical software, and intelligent applications.</p>
+        <p class="hero-copy">Hey, I'm <strong data-name>Vinayak Khunteta</strong> — an MCA graduate in AI & ML with hands-on experience in frontend development, Salesforce application development, SQL-based data analysis, and enterprise applications.</p>
         <div class="actions">
           <a class="btn btn-primary" href="#work">Explore my work <span>↗</span></a>
-          <a class="btn btn-ghost" href="Vinayak__Khunteta__.pdf" download>Download resume ↓</a>
+          <a class="btn btn-ghost" href="KHUNTETA_VINAYAK.pdf" download>Download resume ↓</a>
           <a class="btn btn-ghost" href="mailto:vinayak7khunteta@gmail.com">Get in touch <span>↗</span></a>
         </div>
         <div class="scroll-note"><span>↓</span> Scroll to explore</div>
@@ -143,8 +200,8 @@
         <div class="orbit">
           <span class="orbit-label label-one">Curious by nature</span>
           <span class="orbit-label label-two">Build · Learn · Iterate</span>
-          <span class="orbit-label label-three">Jaipur, India</span>
-          <div class="initials">VK</div>
+          <span class="orbiter"></span><span class="orbiter two"></span>
+          <div class="initials" data-initials title="Click me!">VK</div>
         </div>
       </div>
     </div>
@@ -152,15 +209,15 @@
 
   <section id="about">
     <div class="wrap">
-      <div class="section-head reveal"><div><div class="eyebrow">01 / A little about me</div><h2>More than just<br>writing code.</h2></div><p>I like working at the intersection of software, data, and thoughtful user experiences.</p></div>
+      <div class="section-head reveal"><div><div class="eyebrow">01 / A little about me</div><h2>More than just<br>writing code.</h2></div><p>I work across frontend development, Salesforce application development, SQL-based data analysis, and enterprise business applications.</p></div>
       <div class="about-grid">
         <article class="surface about-main reveal">
-          <p>I'm <strong>Vinayak Khunteta</strong>, an MCA graduate specializing in Artificial Intelligence and Machine Learning. I enjoy building products that are useful, accessible, and easy to work with.</p>
-          <p>My interests span <strong>web development, machine learning, data analytics, and UI/UX</strong>. I like understanding a problem from the user's perspective, then shaping a practical technical solution around it.</p>
-          <p>Whether it's a responsive website, a data-driven application, or an AI-powered project, I bring curiosity, consistency, and a willingness to keep learning.</p>
+          <p>I'm <strong data-name>Vinayak Khunteta</strong>, an MCA graduate specializing in Artificial Intelligence and Machine Learning. My experience includes frontend development, Salesforce applications, SQL analytics, and enterprise software.</p>
+          <p>My technical work spans <strong>React.js, JavaScript, Python, SQL, Apex, and Lightning Web Components</strong>. I enjoy translating business requirements into useful application features and data-driven solutions.</p>
+          <p>I have contributed to enterprise platforms, interactive dashboards, Salesforce workflows, and machine-learning applications, with a focus on usability, data accuracy, and continuous improvement.</p>
         </article>
         <div class="facts reveal">
-          <div class="fact"><small>Based in</small><b>Jaipur, Rajasthan</b></div>
+          <div class="fact"><small>Based in</small><b>Jaipur, Rajasthan, India</b></div>
           <div class="fact"><small>Education</small><b>MCA · AI & ML</b></div>
           <div class="fact"><small>Focus</small><b>Software & AI</b></div>
           <div class="fact"><small>Currently</small><b>Building & learning</b></div>
@@ -177,21 +234,21 @@
       <article class="surface experience reveal">
         <div class="date">SEP 2026 — PRESENT</div>
         <div><h3>Software Development Intern</h3><div class="company">DBA Lounge Pvt. Ltd.</div>
-          <p>Contribute to software development activities and work on business application requirements. Gain practical exposure to application workflows, requirement understanding, and implementation of project features.</p>
-          <div class="chips"><span class="chip">Software Development</span><span class="chip">Business Applications</span><span class="chip">Implementation</span></div>
+          <p>Contribute to software development and enterprise application projects across frontend development, Salesforce, and data analytics. Develop and enhance Flowdesk frontend components using React.js, JavaScript, HTML, and CSS; write SQL queries for enterprise data; build KPI dashboards; and support Salesforce application development, configuration, business logic, and automation.</p>
+          <div class="chips"><span class="chip">React.js</span><span class="chip">JavaScript</span><span class="chip">SQL</span><span class="chip">Salesforce</span><span class="chip">Dashboards</span></div>
         </div>
       </article>
       <article class="surface experience reveal" style="margin-top:14px">
         <div class="date">JUN 2026 — AUG 2026</div>
         <div><h3>Business Analyst</h3><div class="company">Liyan IT Solution</div>
-          <p>Supported business analysis activities, requirement understanding, documentation, and coordination of project needs. Applied analytical and problem-solving skills to understand business processes and support software solutions.</p>
-          <div class="chips"><span class="chip">Business Analysis</span><span class="chip">Requirements</span><span class="chip">Documentation</span><span class="chip">Process Analysis</span></div>
+          <p>Supported requirement gathering, documentation, and stakeholder coordination. Helped understand business processes and translate requirements into practical software solutions.</p>
+          <div class="chips"><span class="chip">Business Analysis</span><span class="chip">Requirements</span><span class="chip">Documentation</span><span class="chip">Stakeholder Coordination</span></div>
         </div>
       </article>
       <article class="surface experience reveal" style="margin-top:14px">
         <div class="date">FEB 2026 — APR 2026</div>
         <div><h3>Freelance Web Developer</h3><div class="company">Mangroves Consultancy</div>
-          <p>Worked on consultancy website development, responsive page layouts, styling, and user-interface improvements. Developed website sections with a focus on usability, consistent visual design, and professional presentation.</p>
+          <p>Developed a consultancy website with responsive layouts, styling, and user-interface improvements, focusing on usability, visual consistency, and professional presentation.</p>
           <div class="chips"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">Responsive Design</span></div>
         </div>
       </article>
@@ -202,29 +259,27 @@
     <div class="wrap">
       <div class="section-head reveal"><div><div class="eyebrow">03 / Toolkit</div><h2>Skills & technologies.</h2></div><p>A practical toolkit for building applications, working with data, and solving problems.</p></div>
       <div class="skills-grid">
-        <article class="surface skill-box reveal"><div class="icon">⌘</div><h3>Programming</h3><p>Python<br>Java<br>C++<br>JavaScript</p></article>
-        <article class="surface skill-box reveal"><div class="icon">▤</div><h3>Web development</h3><p>HTML5 · CSS3<br>Bootstrap<br>Flask<br>Responsive design</p></article>
-        <article class="surface skill-box reveal"><div class="icon">✳</div><h3>AI & data</h3><p>Machine Learning<br>Scikit-learn<br>Pandas · NumPy<br>Data analysis</p></article>
-        <article class="surface skill-box reveal"><div class="icon">☁</div><h3>Salesforce</h3><p>Apex · SOQL · DML<br>Lightning Web Components<br>Triggers · Batch Apex<br>Objects · Flows · Security</p></article>
-        <article class="surface skill-box reveal"><div class="icon">⚙</div><h3>Tools & databases</h3><p>MySQL · SQL<br>Salesforce CLI · VS Code<br>Git · GitHub<br>Figma · Photoshop · Canva</p></article>
+        <article class="surface skill-box reveal tilt"><div class="icon">⌘</div><h3>Frontend development</h3><p>HTML5 · CSS3<br>JavaScript · React.js<br>Bootstrap<br>Responsive design · DOM</p></article>
+        <article class="surface skill-box reveal tilt"><div class="icon">☁</div><h3>Salesforce</h3><p>Apex · SOQL · DML<br>Lightning Web Components<br>Triggers · Batch Apex<br>REST API · Security · Sharing</p></article>
+        <article class="surface skill-box reveal tilt"><div class="icon">⌘</div><h3>Programming</h3><p>Python<br>C++ · Java<br>SQL</p></article>
+        <article class="surface skill-box reveal tilt"><div class="icon">▤</div><h3>Database & analytics</h3><p>MySQL · PostgreSQL<br>SQL queries · Data analysis<br>Data visualization<br>KPI reporting · DBMS</p></article>
+        <article class="surface skill-box reveal tilt"><div class="icon">✳</div><h3>AI & machine learning</h3><p>Scikit-learn · Pandas<br>NumPy · TensorFlow/Keras<br>Random Forest<br>TF-IDF · Cosine Similarity</p></article>
+        <article class="surface skill-box reveal tilt"><div class="icon">⚙</div><h3>Tools</h3><p>Salesforce CLI · VS Code<br>Git · GitHub<br>Figma<br>Salesforce Extension Pack</p></article>
       </div>
     </div>
   </section>
 
   <section id="work">
     <div class="wrap">
-      <div class="section-head reveal"><div><div class="eyebrow">04 / Selected work</div><h2>Projects with a purpose.</h2></div><p>A selection of software, machine learning, and web projects. Explore the ideas and technologies behind each one.</p></div>
+      <div class="section-head reveal"><div><div class="eyebrow">04 / Selected work</div><h2>Projects with a purpose.</h2></div><p>Selected company and personal projects across enterprise platforms, data analytics, Salesforce, and machine learning.</p></div>
       <div class="project-filters reveal" role="group" aria-label="Filter projects">
         <button class="filter active" data-filter="all">All projects</button><button class="filter" data-filter="web">Web development</button><button class="filter" data-filter="ai">AI & machine learning</button>
       </div>
       <div class="project-grid">
-        <article class="surface project reveal" data-category="ai"><div class="project-top"><div class="project-mark">JX</div><span class="project-type">AI / Web app</span></div><h3>JobX — AI Job Recommendation</h3><p>A job recommendation platform that matches opportunities to user skills and interests using TF-IDF and cosine similarity, with job filters, saved jobs, admin features, and map integration.</p><div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">TF-IDF</span><span class="chip">Leaflet</span><span class="chip">SQLite</span></div></article>
-        <article class="surface project reveal" data-category="ai"><div class="project-top"><div class="project-mark">SF</div><span class="project-type">Salesforce development</span></div><h3>Employee Performance Management System</h3><p>A Salesforce application for managing employee information, performance reviews, goals, and ratings. Designed custom objects and relationships, configured business rules and access controls, and developed Apex logic, a REST service, and Lightning Web Components for employee lists, dashboards, and review forms.</p><div class="chips"><span class="chip">Salesforce</span><span class="chip">Apex</span><span class="chip">LWC</span><span class="chip">SOQL</span><span class="chip">REST API</span><span class="chip">Salesforce CLI</span></div></article>
-        <article class="surface project reveal" data-category="web"><div class="project-top"><div class="project-mark">WX</div><span class="project-type">Full stack</span></div><h3>Workspace X</h3><p>A collaborative workspace concept for organizing teams, projects, tasks, and workspaces through a responsive interface and authentication flow.</p><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Flask</span><span class="chip">SQL</span></div></article>
-        <article class="surface project reveal" data-category="ai"><div class="project-top"><div class="project-mark">ML</div><span class="project-type">Machine learning</span></div><h3>Credit Card Fraud Detection</h3><p>A machine learning project focused on identifying potentially fraudulent transactions through data preprocessing, feature engineering, and classification.</p><div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Scikit-learn</span></div></article>
-        <article class="surface project reveal" data-category="web"><div class="project-top"><div class="project-mark">MC</div><span class="project-type">Corporate website</span></div><h3>Mangroves Consulting</h3><p>A responsive consulting website with service information, leadership content, blog sections, contact functionality, and a polished brand experience.</p><div class="chips"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">Bootstrap</span></div></article>
-        <article class="surface project reveal" data-category="ai"><div class="project-top"><div class="project-mark">♥</div><span class="project-type">Machine learning</span></div><h3>Heart Disease Prediction</h3><p>A desktop prediction application using a Random Forest classifier, dataset preprocessing, and a Tkinter graphical interface.</p><div class="chips"><span class="chip">Python</span><span class="chip">Random Forest</span><span class="chip">Tkinter</span><span class="chip">Pandas</span></div></article>
-        <article class="surface project reveal" data-category="web"><div class="project-top"><div class="project-mark">VK</div><span class="project-type">Personal website</span></div><h3>Developer Portfolio</h3><p>A personal portfolio created to present projects, experience, technical skills, education, and ways to connect.</p><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">UI/UX</span></div></article>
+        <article class="surface project reveal tilt" data-category="web"><div class="project-top"><div class="project-mark">FD</div><span class="project-type">Company project · Enterprise platform</span></div><h3>Flowdesk — Enterprise Management Platform</h3><p>Contributed to frontend development of an enterprise platform for employee and organizational workflow management. Worked on employee management, attendance, leave management, timesheets, workspace, and communication features, enhancing responsive UI components and integrating frontend functionality with backend APIs.</p><div class="chips"><span class="chip">React.js</span><span class="chip">JavaScript</span><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">REST APIs</span></div></article>
+        <article class="surface project reveal tilt" data-category="ai"><div class="project-top"><div class="project-mark">DA</div><span class="project-type">Company project · Data analytics</span></div><h3>Enterprise Data Analytics & Dashboard Development</h3><p>Developed business dashboards using enterprise data to present KPIs and analytical insights. Wrote SQL queries with joins, filtering, aggregation, and data transformations; supported visualizations, data validation, reporting, and troubleshooting data discrepancies.</p><div class="chips"><span class="chip">SQL</span><span class="chip">PostgreSQL</span><span class="chip">Data Analysis</span><span class="chip">Dashboards</span></div></article>
+        <article class="surface project reveal tilt" data-category="ai"><div class="project-top"><div class="project-mark">EP</div><span class="project-type">Salesforce · Company project</span></div><h3>Employee Performance Management System (EPMS)</h3><p>Designed a Salesforce system for employee information, performance reviews, goals, and ratings. Modelled custom objects and configured record types, validation rules, formula fields, and roll-up summaries. Developed Apex, triggers, batch processing, REST services, and Lightning Web Components for employee lists, dashboards, and review forms.</p><div class="chips"><span class="chip">Salesforce</span><span class="chip">Apex</span><span class="chip">SOQL</span><span class="chip">LWC</span><span class="chip">REST API</span><span class="chip">Salesforce CLI</span></div></article>
+        <article class="surface project reveal tilt" data-category="ai"><div class="project-top"><div class="project-mark">JX</div><span class="project-type">Machine learning · Web application</span></div><h3>JobX — Job Recommendation System</h3><p>Developed a web-based job recommendation application using Python, Flask, and machine learning. Implemented TF-IDF and cosine similarity to match job opportunities with user skills and preferences, with location-based job discovery and map integration.</p><div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">Scikit-learn</span><span class="chip">Pandas</span><span class="chip">MySQL</span></div></article>
       </div>
     </div>
   </section>
@@ -233,25 +288,23 @@
     <div class="wrap">
       <div class="section-head reveal"><div><div class="eyebrow">05 / Education</div><h2>The learning path.</h2></div></div>
       <div class="education-grid">
-        <article class="surface edu reveal"><div class="year">2024 — 2026</div><h3>Master of Computer Applications</h3><p>Chandigarh University · Specialization in AI & ML</p></article>
-        <article class="surface edu reveal"><div class="year">2021 — 2024</div><h3>Bachelor of Computer Applications</h3><p>University of Rajasthan</p></article>
-        <article class="surface edu reveal"><div class="year">2021</div><h3>Senior Secondary · CBSE</h3><p>N.K. Public School</p></article>
-        <article class="surface edu reveal"><div class="year">2019</div><h3>Secondary · CBSE</h3><p>N.K. Public School</p></article>
+        <article class="surface edu reveal"><div class="year">2024 — 2026 · 70%</div><h3>Master of Computer Applications (MCA) — AI/ML</h3><p>Chandigarh University, Mohali</p></article>
+        <article class="surface edu reveal"><div class="year">2021 — 2024 · 70%</div><h3>Bachelor of Computer Applications (BCA)</h3><p>University of Rajasthan, Jaipur</p></article>
+        <article class="surface edu reveal"><div class="year">2021 · 85%</div><h3>Class XII · CBSE</h3><p>N.K. Public School, Jaipur</p></article>
+        <article class="surface edu reveal"><div class="year">2019 · 65%</div><h3>Class X · CBSE</h3><p>N.K. Public School, Jaipur</p></article>
       </div>
     </div>
   </section>
 
   <section id="certifications">
     <div class="wrap">
-      <div class="section-head reveal"><div><div class="eyebrow">06 / Continuous learning</div><h2>Certifications & learning.</h2></div><p>Courses and learning experiences listed in the current portfolio.</p></div>
+      <div class="section-head reveal"><div><div class="eyebrow">06 / Continuous learning</div><h2>Certifications & learning.</h2></div><p>Professional learning in machine learning, Python, Java, and frontend development.</p></div>
       <div class="cert-list">
-        <article class="surface cert reveal"><b>Machine Learning with Python</b><span>IBM</span></article>
-        <article class="surface cert reveal"><b>Python for Data Science, AI & Development</b><span>IBM</span></article>
-        <article class="surface cert reveal"><b>Java Programming</b><span>Coursera</span></article>
-        <article class="surface cert reveal"><b>Introduction to OOP with Java</b><span>Coursera</span></article>
+        <article class="surface cert reveal"><b>Machine Learning with Python</b><span>IBM / Coursera</span></article>
+        <article class="surface cert reveal"><b>Python for Data Science, AI and Development</b><span>IBM / Coursera</span></article>
+        <article class="surface cert reveal"><b>Java Programming and Object-Oriented Programming</b><span>Coursera</span></article>
         <article class="surface cert reveal"><b>Sequence Models</b><span>DeepLearning.AI</span></article>
-        <article class="surface cert reveal"><b>React Basics</b><span>Meta</span></article>
-        <article class="surface cert reveal"><b>Python Web Applications</b><span>Coursera</span></article>
+        <article class="surface cert reveal"><b>React Basics</b><span>Meta / Coursera</span></article>
         <article class="surface cert reveal"><b>Inter-College Hackathon</b><span>Participant</span></article>
       </div>
     </div>
@@ -260,17 +313,26 @@
   <section id="contact">
     <div class="wrap">
       <div class="contact-box surface reveal">
-        <div><div class="eyebrow">07 / Get in touch</div><h2>Have an idea?<br>Let's build something.</h2><p>I'm open to opportunities, collaborations, and interesting projects across software development, AI, and data.</p>
-          <div class="contact-links"><a href="mailto:vinayak7khunteta@gmail.com">Email ↗</a><a href="https://www.linkedin.com/in/vinayak-khunteta-0959aa1b5" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/Vinayakkhunteta" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+        <div><div class="eyebrow">07 / Get in touch</div><h2>Have an idea?<br>Let's build something.</h2><p>I'm open to opportunities and collaborations in software development, Salesforce, frontend engineering, and data analytics.</p>
+          <div class="contact-links"><a href="mailto:Vinayak7khunteta@gmail.com">Email: Vinayak7khunteta@gmail.com ↗</a><a href="https://www.linkedin.com/in/vinayak-khunteta-0959aa1b5" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/Vinayakkhunteta" target="_blank" rel="noreferrer">GitHub ↗</a></div>
         </div>
-        <a class="btn btn-primary" href="mailto:vinayak7khunteta@gmail.com?subject=Let's%20connect">Say hello ↗</a>
+        <a class="btn btn-primary" href="tel:+917878409036">Call: +91 7878409036 ↗</a>
       </div>
     </div>
   </section>
 </main>
 
-<footer><div class="wrap footer-row"><span>© <span id="year"></span> Vinayak Khunteta. Built with curiosity.</span><a href="#home">Back to top ↑</a></div></footer>
+<footer><div class="wrap footer-row"><span>© <span id="year"></span> <span data-name>Vinayak Khunteta</span>. Built with curiosity.</span><a href="#home">Back to top ↑</a></div></footer>
 <script>
+  // ✏️ Edit your name here — it updates every place it appears on the page.
+  const PROFILE={name:'Vinayak Khunteta',initials:'VK',photo:'profile.webp'};
+  document.querySelectorAll('[data-name]').forEach(el=>el.textContent=PROFILE.name);
+  document.querySelectorAll('[data-initials]').forEach(el=>el.textContent=PROFILE.initials);
+  document.title=document.title.replace('Vinayak Khunteta',PROFILE.name);
+  // Profile photo: replaces the hero VK monogram once the image file exists
+  (()=>{const box=document.querySelector('.hero-side .initials');if(!box||!PROFILE.photo)return;const img=new Image();img.alt=PROFILE.name;img.onload=()=>{box.textContent='';box.appendChild(img);box.classList.add('has-photo');box.closest('.hero-side').setAttribute('aria-label',PROFILE.name+' photo');};img.src=PROFILE.photo;})();
+  const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
   const topbar=document.getElementById('topbar');
   window.addEventListener('scroll',()=>topbar.classList.toggle('scrolled',window.scrollY>20),{passive:true});
   const menuBtn=document.getElementById('menuBtn'), nav=document.getElementById('navlinks');
@@ -284,6 +346,88 @@
     document.querySelectorAll('.project').forEach(card=>{card.style.display=filter==='all'||card.dataset.category===filter?'flex':'none';});
   }));
   document.getElementById('year').textContent=new Date().getFullYear();
+
+  // Split headline into words for a staggered entrance
+  let wi=0;
+  document.querySelectorAll('h1, h1 .accent').forEach(el=>[...el.childNodes].forEach(node=>{
+    if(node.nodeType!==3||!node.textContent.trim())return;
+    const frag=document.createDocumentFragment();
+    node.textContent.split(/(\s+)/).forEach(part=>{
+      if(!part.trim()){frag.append(part);return;}
+      const w=document.createElement('span');w.className='word';w.style.setProperty('--i',wi++);w.textContent=part;frag.append(w);
+    });
+    node.replaceWith(frag);
+  }));
+  // Reorder --i so words animate top-to-bottom in reading order
+  document.querySelectorAll('h1 .word').forEach((w,i)=>w.style.setProperty('--i',i));
+
+  // Stagger reveal delays among siblings
+  document.querySelectorAll('.reveal').forEach(el=>{
+    const sibs=[...el.parentElement.children].filter(c=>c.classList.contains('reveal'));
+    el.style.transitionDelay=Math.min(sibs.indexOf(el),6)*90+'ms';
+    el.addEventListener('transitionend',e=>{if(e.target===el&&e.propertyName==='opacity'){el.style.transitionDelay='';el.classList.add('done');}});
+  });
+
+  // Scroll progress bar
+  const progress=document.getElementById('progress');
+  const updateProgress=()=>{const h=document.documentElement.scrollHeight-innerHeight;progress.style.transform=`scaleX(${h>0?scrollY/h:0})`;};
+  addEventListener('scroll',updateProgress,{passive:true});updateProgress();
+
+  // Clickable monogram
+  const initials=document.querySelector('.initials');
+  initials.addEventListener('click',()=>{initials.classList.remove('boop');void initials.offsetWidth;initials.classList.add('boop');});
+
+  // Re-animate project cards when filtering
+  document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{
+    document.querySelectorAll('.project').forEach((card,i)=>{
+      card.classList.remove('pop');
+      if(card.style.display!=='none'){void card.offsetWidth;card.style.animationDelay=i*60+'ms';card.classList.add('pop');}
+    });
+  }));
+
+  if(!reduceMotion){
+    // Typing effect for the role line
+    const typed=document.getElementById('typed');
+    const roles=['Software developer','AI & ML enthusiast','Salesforce developer','Web developer','Problem solver'];
+    let r=0,c=0,del=false;
+    typed.textContent='';
+    (function type(){
+      const word=roles[r];
+      typed.textContent=word.slice(0,c);
+      if(!del&&c<word.length){c++;setTimeout(type,70);}
+      else if(!del){del=true;setTimeout(type,1600);}
+      else if(c>0){c--;setTimeout(type,35);}
+      else{del=false;r=(r+1)%roles.length;setTimeout(type,300);}
+    })();
+
+    if(matchMedia('(pointer: fine)').matches){
+      // Cursor glow
+      const glow=document.getElementById('cursorGlow');
+      let gx=innerWidth/2,gy=innerHeight/2,tx=gx,ty=gy;
+      addEventListener('mousemove',e=>{tx=e.clientX;ty=e.clientY;glow.classList.add('on');},{passive:true});
+      document.addEventListener('mouseleave',()=>glow.classList.remove('on'));
+      (function follow(){gx+=(tx-gx)*.12;gy+=(ty-gy)*.12;glow.style.transform=`translate(${gx}px,${gy}px)`;requestAnimationFrame(follow);})();
+
+      // 3D tilt + spotlight on cards
+      document.querySelectorAll('.tilt').forEach(card=>{
+        card.addEventListener('mousemove',e=>{
+          const b=card.getBoundingClientRect(),x=(e.clientX-b.left)/b.width,y=(e.clientY-b.top)/b.height;
+          card.style.setProperty('--mx',x*100+'%');card.style.setProperty('--my',y*100+'%');
+          card.style.transform=`perspective(900px) rotateX(${(.5-y)*8}deg) rotateY(${(x-.5)*8}deg) translateY(-5px)`;
+        });
+        card.addEventListener('mouseleave',()=>card.style.transform='');
+      });
+
+      // Magnetic buttons
+      document.querySelectorAll('.btn').forEach(btn=>{
+        btn.addEventListener('mousemove',e=>{
+          const b=btn.getBoundingClientRect();
+          btn.style.transform=`translate(${(e.clientX-b.left-b.width/2)*.25}px,${(e.clientY-b.top-b.height/2)*.35-3}px)`;
+        });
+        btn.addEventListener('mouseleave',()=>btn.style.transform='');
+      });
+    }
+  }
 </script>
 </body>
 </html>
